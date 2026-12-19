@@ -28,16 +28,25 @@ RegisterNumber:
 ```
 
 ## Sourcecode.java:
+```
+import java.util.Scanner;
+public class Main{
+public static void main (String[] args){
+int num=7;
+find_Oddeven(num);
+}
 
-
-
-
-
-
+static void find_Oddeven(int num){
+  if(num%2==0) 
+      System.out.println(num+" is even"); 
+  else 
+      System.out.println(num+" is odd");
+ }
+}
+```
 
 ## OUTPUT:
-
-
+<img width="565" height="297" alt="Screenshot 2026-12-19 105126" src="https://github.com/user-attachments/assets/e7ab14c0-fd1f-4564-8116-268e0298f972" />
 
 ## RESULT:
 Thus, the Java program for the concept of using a static variable for shared data was correctly implemented and verified successfully. 
