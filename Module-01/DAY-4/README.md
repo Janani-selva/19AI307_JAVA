@@ -40,8 +40,8 @@ To write a Java program to calculate and print the area of a circle by defining 
  ```
 /*
 Program to implement a User Defined Method using Java
-Developed by: AJITH A
-RegisterNumber: 212224230012
+Developed by: Janani S
+RegisterNumber: 212224230103
 */
 ```
 
