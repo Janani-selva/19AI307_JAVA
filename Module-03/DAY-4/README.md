@@ -21,22 +21,28 @@ To create a java program using StringTokenizer class that tokenizes a string "My
  ```
 /*
 Program to implement a String Tokenizer using Java
-Developed by: 
-RegisterNumber:  
+Developed by: janani S
+RegisterNumber:  212224230103
 */
 ```
 
 ## Sourcecode.java:
 
+```
 
-
-
-
-
-
+import java.util.StringTokenizer;  
+public class Demo{  
+ public static void main(String args[]){  
+   StringTokenizer st = new StringTokenizer("My name is Java Programming"," ");  
+     while (st.hasMoreTokens()) {  
+         System.out.println(st.nextToken());  
+     }  
+   }  
+}
+```
 ## OUTPUT:
 
-
+<img width="498" height="160" alt="image" src="https://github.com/user-attachments/assets/db3861de-f333-488c-aea7-b9d86373fa1f" />
 
 ## RESULT:
 Thus the java program using StringTokenizer class that tokenizes a string "My name is Java Programming" on the basis of whitespace was executed successfully.
