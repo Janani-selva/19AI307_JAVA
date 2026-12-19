@@ -24,7 +24,34 @@ RegisterNumber:
 ```
 
 ## Sourcecode.java:
+```
+import java.util.Scanner;
 
+public class LargestElement {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int size = scanner.nextInt();
+        int[] array = new int[size];
+
+        for (int i = 0; i < size; i++) {
+            array[i] = scanner.nextInt();
+        }
+
+        int largest = array[0]; // Assume the first element is the largest initially
+
+        for (int i = 1; i < size; i++) {
+            if (array[i] > largest) {
+                largest = array[i];
+            }
+        }
+
+        System.out.println("The largest element in the array is: " + largest);
+
+        scanner.close();
+    }
+}
+```
 
 
 
@@ -33,6 +60,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="431" height="148" alt="image" src="https://github.com/user-attachments/assets/3797ba39-9ca9-433f-b38a-7680161ed7e1" />
 
 
 ## RESULT:
