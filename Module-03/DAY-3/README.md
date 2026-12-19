@@ -14,31 +14,36 @@ To Create a java program use replace() method replaces the given String from the
 6.	Print the modified string using `sb.toString()`
 7.	End
 
-
-
-
-
-
 ## PROGRAM:
  ```
 /*
 Program to implement a String Builder using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Janani S
+RegisterNumber:  212224230103
 */
 ```
 
 ## Sourcecode.java:
+```
+import java.util.Scanner;
 
+public class StringBuilderAppend {
 
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String input = scanner.nextLine();
+        scanner.close();
 
+        StringBuilder sb1 = new StringBuilder(input); // Initialize with input
+        sb1.append("s");
 
-
-
-
+        System.out.println("sb1 = " + sb1.toString());
+    }
+}
+```
 ## OUTPUT:
 
-
+<img width="218" height="72" alt="image" src="https://github.com/user-attachments/assets/0d9adcb3-9850-4b73-8b1c-e2e951c7fbac" />
 
 ## RESULT:
 Thus the java program use replace() method replaces the given String from the specified beginIndex and endIndex and use stringbuilder was executed successfully.
