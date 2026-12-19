@@ -19,13 +19,44 @@
  ```
 /*
 Program to implement a IS-A RELATIONSHIP AND HAS-A RELATIONSHIP using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Janani S
+RegisterNumber:  212224230103
 */
 ```
 
 ## Sourcecode.java:
+```
+import java.util.*;
+import java.util.Scanner;
+class s1{
+    void Oddsum(int number)
+    {
+	int i = 1, sum = 0;
+	while(i <= number) 
+        {
+            sum += i;
+            i++;
+        }
+ 
+    System.out.println("Sum = " + sum);
+    } 
 
+ 
+}
+
+public class Odd_sum{
+	public static void main(String args[])
+	{
+	   int number;  
+      
+      Scanner sc = new Scanner(System.in);
+      number=sc.nextInt();
+      s1 obj=new s1();
+      obj.Oddsum(number);
+	}
+}
+
+```
 
 
 
@@ -33,6 +64,7 @@ RegisterNumber:
 
 
 ## OUTPUT:
+<img width="435" height="263" alt="Screenshot 2026-12-19 130254" src="https://github.com/user-attachments/assets/a8db80da-ac51-4ceb-b722-5ed84c342449" />
 
 
 
