@@ -30,20 +30,47 @@ To create  a Java program to perform the inheritance concept for employee detail
  ```
 /*
 Program to implement a Inheritance using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Janani S
+RegisterNumber:  212224230103
 */
 ```
 
 ## Sourcecode.java:
+```
+class Parent {
+  void display(){
+    System.out.println("I am a Bird");
+  }
+}
 
+class Child extends Parent{
 
+  public void  display(){
+    System.out.println("I am a Parrot");
+  }
 
+  public void print(){
 
+    
+    this.display();
 
+    super.display();
+  }
+}
 
-
+public class Main {
+  public static void main(String[] args) {
+    Child obj = new Child();
+    obj.print();
+  }
+}
+```
 ## OUTPUT:
+```
+Expected             Got
+I am a Parrot        I am a Parrot
+I am a Bird          I am a Bird
+```
 
 
 
